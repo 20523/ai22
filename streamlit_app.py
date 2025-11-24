@@ -74,8 +74,12 @@ CONTENT_BY_LABEL: dict[str, dict[str, list[str]]] = {
     #   "images": ["https://.../jjampong1.jpg", "https://.../jjampong2.jpg"],
     #   "videos": ["https://youtu.be/XXXXXXXXXXX"]
     # },
-}
+labels[0] : {"texts" : ["중국식 냉면은 맛있어"], "images" : ["https://drive.google.com/file/d/18FT0RZlZcWrt_gBNEMJUVI5ifBvfPLXr/view?usp=sharing"]
+labels[1] : {"texts" : ["짜장면은 맛있어"], "images" : ["https://drive.google.com/file/d/18FT0RZlZcWrt_gBNEMJUVI5ifBvfPLXr/view?usp=sharing"]
+labels[2] : {"texts" : ["짬뽕은 맛있어"], "images" : ["https://drive.google.com/file/d/18FT0RZlZcWrt_gBNEMJUVI5ifBvfPLXr/view?usp=sharing"]
+labels[3] : {"texts" : ["탕수육은 맛있어"], "images" : ["https://drive.google.com/file/d/18FT0RZlZcWrt_gBNEMJUVI5ifBvfPLXr/view?usp=sharing"] 
 
+            }
 # ======================
 # 유틸
 # ======================
